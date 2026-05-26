@@ -1,6 +1,7 @@
 # Weather Dashboard
 
-Starter code for the React + Tailwind weather app 
+A polished React + Tailwind weather dashboard that mirrors the live portfolio version at `chadluman.com/weather-dashboard`.
+
 ## Setup
 
 1. Install dependencies:
@@ -23,4 +24,4 @@ npm run dev
 
 ## Deployment
 
-Update `vite.config.js` and `package.json` if your GitHub repo name or username differ from the defaults in this starter.
+The Vite base path is configured for `/weather-dashboard/`. Update `vite.config.js` if the repository path changes.
